@@ -118,6 +118,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [7Maps](https://7it.co.il/7maps/) `https://7it.co.il/7maps/mcp`
   [![7Maps MCP connector](https://glama.ai/mcp/connectors/io.github.XLSV777/7maps/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.XLSV777/7maps)
   🔓 - Daily map of 22,000+ public MCP servers: status, tool risk, changes and routing to a tool; pay per call via x402.
+- [Aentix](https://aentix.com) `https://aentix.com/mcp`
+  [![Aentix MCP connector](https://glama.ai/mcp/connectors/com.aentix/tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.aentix/tools)
+  🔓 - Find the right free, browser-based Aentix tool for a task and get its URL; all tools run client-side.
 - [AgentScout](https://agentscouthq.com/mcp/connect.html) `https://mcp.agentscouthq.com/mcp`
   [![AgentScout MCP connector](https://glama.ai/mcp/connectors/com.agentscouthq/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentscouthq/directory)
   🔓 - Search 2,065+ AI agent tools and 276 MCP servers by keyword or task; compare pricing and get tool details.
@@ -5883,9 +5886,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Klyf](https://klyf.ai) `https://klyf.ai/api/mcp`
   [![Klyf MCP connector](https://glama.ai/mcp/connectors/ai.klyf/klyf/badges/score.svg)](https://glama.ai/mcp/connectors/ai.klyf/klyf)
   🔐 - Read your YouTube analytics, audience and comments, and decide what to fix and what to make next.
-- [Kreatoai](https://kreatoai.com) `https://api.kreatoai.com/mcp`
-  [![Kreatoai MCP connector](https://glama.ai/mcp/connectors/com.kreatoai/kreatoai/badges/score.svg)](https://glama.ai/mcp/connectors/com.kreatoai/kreatoai)
-  🔐 - Schedule and publish posts on 9 networks, including Instagram, TikTok and YouTube, and reply to comments and DMs.
 - [KreatorMesh](https://kreatormesh.com/claude) `https://api.kreatormesh.com/api/mcp`
   [![KreatorMesh MCP connector](https://glama.ai/mcp/connectors/com.kreatormesh/kreatormesh/badges/score.svg)](https://glama.ai/mcp/connectors/com.kreatormesh/kreatormesh)
   🔐 - Schedule posts to 10 platforms and check drafts against hook rules learned from your own audience.
